@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open pomodoro.html)",
+      "Bash(open \"/Users/calvin_chan/Documents/## Dev WorkSpace/#01 - Project workspace/1st-cc-project\")",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(ls -la ~/.ssh/ 2>/dev/null || echo \"没有 .ssh 目录\")",
+      "Read(//Users/calvin_chan/.ssh/**)",
+      "Bash(ssh-keygen -t ed25519 -C \"calvin_cc_chan@126.com\" -f ~/.ssh/id_ed25519 -N \"\")",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
